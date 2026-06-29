@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+*.dbmdl
+*.dbproj.schemaview
+*.pdb
+*.mdb
+*.pidb
+*.psess
+*.vsp
+*.vspx
+
+# Папки сборки
+bin/
+obj/
+packages/
+
+# Результаты сборки
+*.dll
+*.exe
+*.exe.config
+
+# Временные файлы
+*.tmp
+*.log
+*.tlog
+*.cache
+
+# Пользовательские настройки
+*.user
+*.suo
+*.sln.docstates
